@@ -1,0 +1,63 @@
+header{
+               
+    background-color:#333333;
+    padding: 0px 10px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    }
+ .home:hover{
+    color:orange;
+}
+
+.about:hover{
+    color:orange;
+}
+.home{
+    margin-right:50px;
+}
+nav{
+    font-size: 20px;
+    font-weight: bold;
+}
+li{  
+    margin: 0 15px;
+}
+ul{
+    display: flex;
+    }
+   
+body{
+    text-align: center;
+     background-image: linear-gradient(to top, #30cfd0 0%, #330867 100%);;
+    font-size: 20px;
+    }
+div{
+     padding:50px;
+}
+
+footer{
+    padding:0 25px;
+    left:0;
+    bottom:0;
+    position:fixed;
+    width:100%;
+    background-color: yellow;   
+}
+a:hover{
+        color:blue;
+}
+h3{
+    color:red;
+}
+img{
+    width:500px;
+    height:500px;
+}
+
+table{
+    width:500px;
+    height: 200px;
+    margin-bottom: 50px;
+}
